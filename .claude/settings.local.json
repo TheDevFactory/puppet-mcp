@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:help.puppet.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"const z = require\\(''zod''\\); console.log\\(Object.keys\\(z\\).slice\\(0,20\\)\\)\")",
+      "Bash(node -e \"import\\(''zod''\\).then\\(z => console.log\\(z.default ? ''has default'' : ''no default'', Object.keys\\(z\\).slice\\(0,20\\)\\)\\)\")",
+      "Bash(node:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(PUPPET_HOST=puppet.test.local PUPPET_TOKEN=test-token-12345 node dist/web.js)",
+      "Bash(npx kill-port:*)",
+      "Bash(taskkill //F //FI 'WINDOWTITLE eq node*')",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill:*)",
+      "Bash(fuser -k 3000/tcp)",
+      "Bash(netstat -ano)",
+      "Bash(npm run:*)",
+      "Bash(PUPPET_HOST=puppet.example.com PUPPET_TOKEN=temp-token-12345 npm run dev)",
+      "Bash(PUPPET_HOST=puppet.example.com PUPPET_TOKEN=temp-token-12345 npx tsx src/web.ts)",
+      "Bash(taskkill //F //IM tsx.exe)",
+      "Bash(taskkill //F //IM node.exe)"
+    ]
+  }
+}
